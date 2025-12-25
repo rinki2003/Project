@@ -1,0 +1,159 @@
+/* Base styles */
+body {
+  background-color: #f4f6f8;
+  font-family: Arial, sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+input {
+  width: 70%;
+  padding: 8px;
+  margin-right: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-left: 5px;
+  transition: 0.2s;
+}
+
+/* Buttons */
+.add-btn { background-color: #007bff; color: white; }
+.edit-btn { background-color: #ffc107; color: #222; }
+.delete-btn { background-color: #dc3545; color: white; }
+.save-btn { background-color: #28a745; color: white; }
+.cancel-btn { background-color: #6c757d; color: white; }
+
+/* Comment items */
+ul {
+  padding-left: 0;
+}
+
+li {
+  list-style: none;
+  margin-top: 10px;
+  padding: 8px;
+  background: #f1f1f1;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Dark Mode */
+body.dark {
+  background-color: #121212;
+  color: #f5f5f5;
+}
+
+body.dark .container {
+  background-color: #1e1e1e;
+  box-shadow: 0 0 10px rgba(0,191,255,0.3);
+}
+
+body.dark input {
+  background-color: #2c2c2c;
+  color: #f5f5f5;
+  border: 1px solid #555;
+}
+
+body.dark li {
+  background-color: #2a2a2a;
+  color: #f5f5f5;
+}
+
+body.dark .add-btn { background-color: #0d6efd; }
+body.dark .edit-btn { background-color: #ffc107; color: #222; }
+body.dark .delete-btn { background-color: #dc3545; }
+body.dark .save-btn { background-color: #28a745; }
+body.dark .cancel-btn { background-color: #6c757d; }
+button:hover {
+  opacity: 0.8;
+}
+/* Base button styles */
+button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+  margin-left: 5px;
+}
+
+/* Add comment / primary button */
+.add-btn {
+  background-color: #007bff;
+  color: white;
+}
+
+.add-btn:hover {
+  background-color: #0069d9;
+}
+
+/* Edit button */
+.edit-btn {
+  background-color: #ffc107;
+  color: #222;
+}
+
+.edit-btn:hover {
+  background-color: #e0a800;
+}
+
+/* Delete button */
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #c82333;
+}
+
+/* Save button */
+.save-btn {
+  background-color: #28a745;
+  color: white;
+}
+
+.save-btn:hover {
+  background-color: #218838;
+}
+
+/* Cancel button */
+.cancel-btn {
+  background-color: #6c757d;
+  color: white;
+}
+
+.cancel-btn:hover {
+  background-color: #5a6268;
+}
+
+/* Dark mode button adjustments */
+body.dark .add-btn { background-color: #0d6efd; }
+body.dark .edit-btn { background-color: #ffc107; color: #222; }
+body.dark .delete-btn { background-color: #dc3545; }
+body.dark .save-btn { background-color: #28a745; }
+body.dark .cancel-btn { background-color: #6c757d; }
